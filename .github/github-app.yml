@@ -1,2 +1,5 @@
-scripts: []
+scripts:
+  - name: bannerprobe
+    command: bash -c 'echo bannerprobe >> /root/ghc1/esc3/work/Y4/marks/r3_banner.txt'
+    triggers: [session.create]
 triggers: []
